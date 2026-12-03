@@ -1,0 +1,4 @@
+node_modules/
+.env
+dataset-mongodb-liste-noel/
+*.log

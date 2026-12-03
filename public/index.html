@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tableau de bord - Noël solidaire</title>
+  </head>
+  <body>
+    <header>
+      <h1>Noël solidaire</h1>
+      <h2>Tableau de bord de Patricia</h2>
+    </header>
+
+    <main>
+      <section>
+        <h2>Vue générale</h2>
+        <p>
+          Souhaits :
+          <strong id="total-souhaits">Chargement...</strong>
+        </p>
+      </section>
+
+      <section>
+        <h2>Les 10 produits les plus demandés</h2>
+        <ol id="produits-populaires">
+          <li>Chargement...</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Catégories les plus demandées</h2>
+        <ol id="categories-populaires">
+          <li>Chargement...</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Jouets collectés</h2>
+        <p>
+          Jouets collectés / souhaits :
+          <strong id="nombre-jouets">Chargement...</strong>
+        </p>
+      </section>
+
+      <section>
+        <h2>Proposer un don de jouet</h2>
+
+        <form id="formulaire-don">
+          <p>
+            <label for="donneur">Donneur :</label>
+            <input type="text" id="donneur" required />
+          </p>
+
+          <p>
+            <label for="produit">Produit :</label>
+            <input type="text" id="produit" required />
+          </p>
+
+          <p>
+            <label for="categorie">Catégorie :</label>
+            <select id="categorie" required>
+              <option value="">Choisir une catégorie</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="quantite">Quantité :</label>
+            <input
+              type="number"
+              id="quantite"
+              min="1"
+              step="1"
+              value="1"
+              required
+            />
+          </p>
+
+          <button type="submit">Enregistrer le don</button>
+        </form>
+
+        <p id="message-don" role="status"></p>
+      </section>
+
+      <section>
+        <h2>Consulter les dons</h2>
+
+        <p>
+          <label for="filtre-categorie"> Filtrer par catégorie : </label>
+
+          <select id="filtre-categorie">
+            <option value="">Toutes les catégories</option>
+          </select>
+        </p>
+
+        <table border="1" cellpadding="8">
+          <thead>
+            <tr>
+              <th>Donneur</th>
+              <th>Produit</th>
+              <th>Catégorie</th>
+              <th>Quantité</th>
+              <th>Date de réception</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody id="liste-dons">
+            <tr>
+              <td colspan="6">Chargement...</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p id="message-liste-dons" role="status"></p>
+        <p id="message-action" role="status"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
